@@ -16,6 +16,7 @@ This lab focuses on practical foundations for cybersecurity:
 | Scanning | basic Nmap scans, listening ports and service discovery | [Nmap basics](nmap-basics.md) |
 | Packet Analysis | Wireshark and tcpdump packet capture and filtering | [Wireshark basics](wireshark-basics.md), [tcpdump basics](tcpdump-basics.md) |
 | Python | sockets, TCP client/server, port scanning, banner grabbing and reverse DNS | [Python tools folder](python-security-tools/) |
+| Firewall | Scoped inbound rules, conflict troubleshooting and allow/block validation | [Windows Firewall Lab](Firewall%20Lab.md) |
 | Lab Evidence | screenshots from practical exercises | [screenshots index](screenshots.md) |
 
 ## Lab Environment
@@ -45,6 +46,7 @@ This lab focuses on practical foundations for cybersecurity:
 | Wireshark Analysis | [wireshark-basics.md](wireshark-basics.md) | Wireshark packet analysis and protocol inspection |
 | tcpdump Analysis | [tcpdump-basics.md](tcpdump-basics.md) | Packet capture and filtering with tcpdump |
 | Python Security Tools | [python-security-tools/](python-security-tools/) | Python networking and cybersecurity scripts |
+| Windows Firewall | [Firewall Lab.md](Firewall%20Lab.md) | Firewall configuration, troubleshooting and technical evidence |
 | Screenshots and Evidence | [screenshots.md](screenshots.md) | Organized screenshots from practical labs |
 
 ## Python Security Tools
