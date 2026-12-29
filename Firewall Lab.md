@@ -65,11 +65,12 @@ The screenshots show real outputs from this exercise. Personal username, local i
 
 ### Windows — firewall rule, server response and cleanup
 
-![Windows Firewall evidence](evidence/firewall-windows.png)
+<img width="2048" height="1110" alt="firewall-windows" src="https://github.com/user-attachments/assets/08d42b89-17a9-4602-85f1-dbf3be3c07f1" />
+
 
 ### Kali — blocked, allowed, blocked
 
-![Kali connectivity test evidence](evidence/firewall-kali.png)
+<img width="1287" height="807" alt="firewall-kali" src="https://github.com/user-attachments/assets/1f879c5f-0817-4de4-84fe-e17fa8a5abf0" />
 
 ## Lessons learned
 
