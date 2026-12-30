@@ -1,6 +1,6 @@
 # Home Cyber Lab
 
-Personal cybersecurity laboratory built with VirtualBox, Kali Linux and Python.
+Personal cybersecurity laboratory built with VirtualBox, Kali Linux, Python and Wazuh.
 
 This repository documents my hands-on learning path in Linux, networking, packet analysis and basic cybersecurity tooling. The goal is to show practical work, clear documentation and steady progress through real lab activities.
 
@@ -17,6 +17,7 @@ This lab focuses on practical foundations for cybersecurity:
 | Packet Analysis | Wireshark and tcpdump packet capture and filtering | [Wireshark basics](wireshark-basics.md), [tcpdump basics](tcpdump-basics.md) |
 | Python | sockets, TCP client/server, port scanning, banner grabbing and reverse DNS | [Python tools folder](python-security-tools/) |
 | Firewall | Scoped inbound rules, conflict troubleshooting and allow/block validation | [Windows Firewall Lab](Firewall%20Lab.md) |
+| SOC / SIEM | Wazuh endpoint monitoring, alert triage, file integrity and vulnerability management | [Wazuh SOC Lab](Wazuh%20SOC%20Lab.md) |
 | Lab Evidence | screenshots from practical exercises | [screenshots index](screenshots.md) |
 
 ## Lab Environment
@@ -29,7 +30,9 @@ This lab focuses on practical foundations for cybersecurity:
 | RAM | 4 GB |
 | CPU | 2 vCPU |
 | Network Mode | NAT |
-| Main Tools | Wireshark, tcpdump, Netcat, Python, Nmap |
+| Main Tools | Wireshark, tcpdump, Netcat, Python, Nmap, Wazuh |
+
+The Wazuh SOC exercise uses a separate isolated monitoring network. See [Wazuh SOC Lab](Wazuh%20SOC%20Lab.md) for its scope and results.
 
 ## Repository Structure
 
@@ -47,6 +50,7 @@ This lab focuses on practical foundations for cybersecurity:
 | tcpdump Analysis | [tcpdump-basics.md](tcpdump-basics.md) | Packet capture and filtering with tcpdump |
 | Python Security Tools | [python-security-tools/](python-security-tools/) | Python networking and cybersecurity scripts |
 | Windows Firewall | [Firewall Lab.md](Firewall%20Lab.md) | Firewall configuration, troubleshooting and technical evidence |
+| Wazuh SOC Lab | [Wazuh SOC Lab.md](Wazuh%20SOC%20Lab.md) | Endpoint alert investigation, FIM, vulnerability triage and SOC reporting |
 | Screenshots and Evidence | [screenshots.md](screenshots.md) | Organized screenshots from practical labs |
 
 ## Python Security Tools
@@ -74,10 +78,10 @@ Screenshots are collected in one organized index instead of being loaded directl
 | Wireshark | Deeper packet analysis and protocol filtering |
 | Python | More automation and security-focused scripts |
 | Bash | Basic scripting for Linux administration |
-| Monitoring | Network monitoring and log review |
+| Monitoring | Deeper event correlation and endpoint monitoring |
 | Web Security | HTTP, HTTPS and beginner web security concepts |
 | TryHackMe | Beginner labs and writeups |
-| SOC Fundamentals | Alerts, logs, investigation workflow and documentation |
+| SOC Fundamentals | Extend triage to more complex incident scenarios and remediation verification |
 
 ## Goal
 
