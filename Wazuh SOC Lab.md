@@ -206,6 +206,8 @@ Network metadata can help correlate activity, but a packet capture alone does no
 
 ## 6. SOC Reporting and Decision-Making
 
+Read the standalone **[SOC Analysis Report](reports/wazuh-soc-report.md)** for the case dispositions, evidence references, risk assessment and proposed actions.
+
 I documented the evidence and practiced a concise ticket format:
 
 | Ticket field | Example from the authentication exercise |
