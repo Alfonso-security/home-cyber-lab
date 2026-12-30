@@ -51,6 +51,7 @@ The Wazuh SOC exercise uses a separate isolated monitoring network. See [Wazuh S
 | Python Security Tools | [python-security-tools/](python-security-tools/) | Python networking and cybersecurity scripts |
 | Windows Firewall | [Firewall Lab.md](Firewall%20Lab.md) | Firewall configuration, troubleshooting and technical evidence |
 | Wazuh SOC Lab | [Wazuh SOC Lab.md](Wazuh%20SOC%20Lab.md) | Endpoint alert investigation, FIM, vulnerability triage and SOC reporting |
+| SOC Analysis Report | [reports/wazuh-soc-report.md](reports/wazuh-soc-report.md) | Alert dispositions, evidence and remediation planning |
 | Screenshots and Evidence | [screenshots.md](screenshots.md) | Organized screenshots from practical labs |
 
 ## Python Security Tools
